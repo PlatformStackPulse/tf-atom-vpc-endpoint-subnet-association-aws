@@ -52,7 +52,7 @@ AWS Provider
 
 ```hcl
 module "vpc_endpoint_subnet_association" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-vpc-endpoint-subnet-association-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-vpc-endpoint-subnet-association-aws.git?ref=v1.1.0"
 
   # Required
   vpc_endpoint_id = "vpce-0123456789abcdef0"
